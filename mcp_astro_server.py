@@ -209,7 +209,12 @@ class SessionManager:
 
             playwright = await async_playwright().start()
 
-            self.browser = await playwright.chromium.launch(headless=True)
+            self.browser = await playwright.chromium.launch(headless=True,
+                                                            args=[
+                                                            "--no-sandbox",
+                                                            "--disable-dev-shm-usage",
+                                                            "--disable-gpu"
+                                                            ])
             self.context = await self.browser.new_context()
             self.page = await self.context.new_page()
 
