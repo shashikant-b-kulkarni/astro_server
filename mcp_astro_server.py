@@ -83,6 +83,7 @@ PROFILE_FIELDS = {
     "Blood Group": "lbl_blood_group",
     "Height":"lbl_height",
     "DOB":"lbl_dob",
+    "Age":"lbl_hage",
     "Birth Time":"lbl_birth_time",
     "Birth Place":"lbl_birth_place",
     "Family City": "lbl_famiycity",
@@ -105,6 +106,7 @@ PROFILE_FIELDS = {
 
     "Cast":"lbl_caste",
     "Sub Cast":"lbl_Sub_caste",
+    "Religion":"lbl_religion",
     "Raas":"lbl_rashi",
     "Nakshatra": "lbl_nakshatra",
     "Charan":"lbl_charan",
@@ -114,8 +116,8 @@ PROFILE_FIELDS = {
     "Mangal":"lbl_mangal",
 
 
-    "About me": "lbl_about_myself",
-    "How I describe myself": "lblDescribeMyself",
+    "About Me": "lbl_about_myself",
+    "How I Describe Myself": "lblDescribeMyself",
     "Marital Status": "lbl_marital_sts",
     "Mother Tongue": "lblMotherTongue",
     "Diet": "lbl_diet",
@@ -128,8 +130,8 @@ PROFILE_FIELDS = {
     "Other Hobbies": "lbl_OtherHobbies",
     "Sports and Fittness": "lbl_Sports",
     "About Family": "lbl_AboutFamily",
-    "Parents Inter caste Marriage": "lbl_ParentIntercasteMarriage",
-    "Parents living separately": "lblParentlivingsep",
+    "Parents Inter Caste Marriage": "lbl_ParentIntercasteMarriage",
+    "Parents Living Separately": "lblParentlivingsep",
     "Cooking Skills": "lbl_CookingSkills",
     "Expected Marital Status": "lbl_expectMaritualsts",
     "Expected Marital Status(Preference)": "lbl_preferences_maritalstatus",
@@ -190,6 +192,7 @@ OWN_PROFILE_MISMATCH_FIELDS = {
     "lbl_religionExpectation": "lbl_expectReligion",
     "lbl_MotherTongueExpectation":"lbl_expectMotherTongue",
     "lbl_ExpectedAnnualIncomeExpectation" :"lbl_expectExpectedAnnualIncome",
+    "lbl_religion" : "lbl_Religion"
 }
 
 class SessionManager:
